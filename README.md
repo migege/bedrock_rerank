@@ -6,10 +6,10 @@
 
 ### Description
 
-将 Amazon Bedrock 重排序模型创建为 Dify 工具
-Making reranking models on Amazon Bedrock as Dify tools
-Amazon Bedrock のリランキングモデルを Dify ツールとして作成
-Criando modelos de reranking do Amazon Bedrock como ferramentas do Dify
+-   将 Amazon Bedrock 重排序模型创建为 Dify 工具
+-   Making reranking models on Amazon Bedrock as Dify tools
+-   Amazon Bedrock のリランキングモデルを Dify ツールとして作成
+-   Criando modelos de reranking do Amazon Bedrock como ferramentas do Dify
 
 ### Instructions
 
