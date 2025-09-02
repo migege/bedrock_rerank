@@ -1,0 +1,65 @@
+identity:
+  author: migege
+  name: bedrock_rerank
+  label:
+    en_US: Amazon Bedrock Rerank
+    ja_JP: Amazon Bedrock リランク
+    zh_Hans: Amazon Bedrock 重排序
+    pt_BR: Amazon Bedrock Rerank
+  description:
+    en_US: Making reranking models on Amazon Bedrock as Dify tools
+    ja_JP: Amazon Bedrock のリランキングモデルを Dify ツールとして作成
+    zh_Hans: 将 Amazon Bedrock 重排序模型创建为 Dify 工具
+    pt_BR: Criando modelos de reranking do Amazon Bedrock como ferramentas do Dify
+  icon: icon.svg
+tools:
+  - tools/bedrock_rerank.yaml
+extra:
+  python:
+    source: provider/bedrock_rerank.py
+credentials_for_provider:
+  aws_region:
+    required: true
+    type: text-input
+    label:
+      en_US: AWS Region
+      zh_Hans: AWS 区域
+      pt_BR: Região AWS
+    help:
+      en_US: AWS Region
+      zh_Hans: AWS 区域
+      pt_BR: Região AWS
+    placeholder:
+      en_US: AWS Region
+      zh_Hans: AWS 区域
+      pt_BR: Região AWS
+  aws_access_key_id:
+    required: true
+    type: secret-input
+    label:
+      en_US: AWS Access Key ID
+      zh_Hans: AWS 访问密钥 ID
+      pt_BR: ID da Chave de Acesso AWS
+    help:
+      en_US: AWS Access Key ID
+      zh_Hans: AWS 访问密钥 ID
+      pt_BR: ID da Chave de Acesso AWS
+    placeholder:
+      en_US: AKIAIOSFODNN7EXAMPLE
+      zh_Hans: AKIAIOSFODNN7EXAMPLE
+      pt_BR: AKIAIOSFODNN7EXAMPLE
+  aws_secret_access_key:
+    required: true
+    type: secret-input
+    label:
+      en_US: AWS Secret Access Key
+      zh_Hans: AWS 秘密访问密钥
+      pt_BR: Chave de Acesso Secreta AWS
+    help:
+      en_US: AWS Secret Access Key
+      zh_Hans: AWS 秘密访问密钥
+      pt_BR: Chave de Acesso Secreta AWS
+    placeholder:
+      en_US: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+      zh_Hans: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+      pt_BR: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY

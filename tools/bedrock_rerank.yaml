@@ -1,0 +1,63 @@
+identity:
+  name: bedrock_rerank
+  author: migege
+  label:
+    en_US: Amazon Bedrock Rerank
+    ja_JP: Amazon Bedrock リランク
+    zh_Hans: Amazon Bedrock 重排序
+    pt_BR: Amazon Bedrock Rerank
+description:
+  human:
+    en_US: Making reranking models on Amazon Bedrock as Dify tools
+    ja_JP: Amazon Bedrock のリランキングモデルを Dify ツールとして作成
+    zh_Hans: 将 Amazon Bedrock 重排序模型创建为 Dify 工具
+    pt_BR: Criando modelos de reranking do Amazon Bedrock como ferramentas do Dify
+  llm: Making reranking models on bedrock as Dify tools
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询字符串
+      pt_BR: String de consulta
+    human_description:
+      en_US: Query string
+      zh_Hans: 查询字符串
+      pt_BR: String de consulta
+    llm_description: Query string
+    form: llm
+  - name: "documents"
+    type: "string"
+    required: true
+    label:
+      en_US: "Documents"
+      zh_Hans: "文档"
+    human_description:
+      en_US: "JSON array of documents to rerank"
+      zh_Hans: "要重排序的文档JSON数组"
+    form: "llm"
+  - name: "model_name"
+    type: "string"
+    required: true
+    label:
+      en_US: "Rerank Model"
+      zh_Hans: "重排序模型"
+    human_description:
+      en_US: "Name of the rerank model to use"
+      zh_Hans: "要使用的重排序模型名称"
+    form: "form"
+  - name: "top_k"
+    type: "number"
+    required: false
+    default: 10
+    label:
+      en_US: "Top K"
+      zh_Hans: "前K个"
+    human_description:
+      en_US: "Number of top documents to return"
+      zh_Hans: "返回的前K个文档数量"
+    form: "form"
+extra:
+  python:
+    source: tools/bedrock_rerank.py
